@@ -23,7 +23,7 @@ variable "email_routing_contact_destination" {
 }
 
 variable "email_routing_youtube_destination" {
-  description = "Destination address for the youtube@nuphirho.dev email routing rule"
+  description = "Destination address that the youtube@nuphirho.dev email routing rule forwards to"
   type        = string
   sensitive   = true
 }
