@@ -21,3 +21,9 @@ variable "email_routing_contact_destination" {
   type        = string
   sensitive   = true
 }
+
+variable "email_routing_youtube_destination" {
+  description = "Destination address for the youtube@nuphirho.dev email routing rule"
+  type        = string
+  sensitive   = true
+}
