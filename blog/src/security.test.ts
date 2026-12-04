@@ -28,7 +28,7 @@ describe('public response security', () => {
 	it('publishes a current security contact', () => {
 		const security = readFileSync('static/.well-known/security.txt', 'utf8');
 
-		expect(security).toContain('Contact: mailto:contact@nuphirho.dev');
+		expect(security).toContain('Contact: mailto:security@nuphirho.dev');
 		expect(security).toContain('Expires: 2027-09-29T00:00:00Z');
 		expect(security).toContain('Canonical: https://blog.nuphirho.dev/.well-known/security.txt');
 	});
