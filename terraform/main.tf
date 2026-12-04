@@ -150,13 +150,59 @@ moved {
   to   = cloudflare_dns_record.dmarc
 }
 
+# CAA: only the authorities Cloudflare uses for Universal SSL may issue for the
+# zone (Cloudflare documentation, April 2026). Sectigo covers backup
+# certificates. Violation reports go to the security@ alias (iodef). Re-check
+# the list against Cloudflare's certificate authorities page before applying.
+locals {
+  caa_issuers = [
+    "letsencrypt.org",
+    "pki.goog; cansignhttpexchanges=yes",
+    "ssl.com",
+    "sectigo.com",
+  ]
+  caa_records = {
+    for pair in setproduct(local.caa_issuers, ["issue", "issuewild"]) :
+    "${pair[1]}-${pair[0]}" => { tag = pair[1], value = pair[0] }
+  }
+}
+
+resource "cloudflare_dns_record" "caa" {
+  for_each = local.caa_records
+
+  zone_id = data.cloudflare_zone.nuphirho.id
+  name    = "@"
+  type    = "CAA"
+  ttl     = 1
+
+  data = {
+    flags = 0
+    tag   = each.value.tag
+    value = each.value.value
+  }
+}
+
+resource "cloudflare_dns_record" "caa_iodef" {
+  zone_id = data.cloudflare_zone.nuphirho.id
+  name    = "@"
+  type    = "CAA"
+  ttl     = 1
+
+  data = {
+    flags = 0
+    tag   = "iodef"
+    value = "mailto:security@nuphirho.dev"
+  }
+}
+
 # ── Email Routing Rules ───────────────────────────────────────
 
 locals {
   user_email_routings = {
-    "privacy" = var.email_routing_privacy_destination
-    "contact" = var.email_routing_contact_destination
-    "youtube" = var.email_routing_youtube_destination
+    "privacy"  = var.email_routing_privacy_destination
+    "contact"  = var.email_routing_contact_destination
+    "security" = var.email_routing_security_destination
+    "youtube"  = var.email_routing_youtube_destination
   }
 }
 

@@ -22,6 +22,12 @@ variable "email_routing_contact_destination" {
   sensitive   = true
 }
 
+variable "email_routing_security_destination" {
+  description = "Destination address for the security@nuphirho.dev email routing rule. Use a Gmail plus address of the form <gmail-local-part>+<site>-<alias>@gmail.com, where <site> is the site name without its top-level domain (here nuphirho) and <alias> is the mailbox name (here security)."
+  type        = string
+  sensitive   = true
+}
+
 variable "email_routing_youtube_destination" {
   description = "Destination address that the youtube@nuphirho.dev email routing rule forwards to"
   type        = string

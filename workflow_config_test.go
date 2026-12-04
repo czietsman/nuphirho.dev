@@ -204,3 +204,11 @@ func checkOrder(t *testing.T, path, content string, fragments []string) {
 		last = i
 	}
 }
+
+func TestTerraformWorkflowPassesEveryEmailRoutingDestination(t *testing.T) {
+	checkContains(t, ".github/workflows/terraform.yml", []string{
+		"TF_VAR_email_routing_privacy_destination: ${{ secrets.EMAIL_ROUTING_PRIVACY_DESTINATION }}",
+		"TF_VAR_email_routing_contact_destination: ${{ secrets.EMAIL_ROUTING_CONTACT_DESTINATION }}",
+		"TF_VAR_email_routing_security_destination: ${{ secrets.EMAIL_ROUTING_SECURITY_DESTINATION }}",
+	})
+}
