@@ -91,5 +91,25 @@
 
 	<hr>
 
+	<section class="entry">
+		<h2>Epoché</h2>
+		<p class="etymology">Greek: ἐποχή. Pyrrhonist. Literally: a holding back.</p>
+		<p>Withholding assent. Not suspending judgement. The Pyrrhonist acts on how things appear and withholds assent only from the further claim that an appearance shows how things really are. Sextus Empiricus draws that line in the first book of his Outlines of Pyrrhonism: assent to what appears, none to what is non-evident.</p>
+		<p>It is a discipline, not hesitation. A passing test is an appearance. Shipping on it is acting on the appearance. Saying the code is correct is the further claim, and that is the one to hold back.</p>
+		<p>The usual translation, suspension of judgement, makes it sound like standing still. It is the opposite. It is how you keep moving without claiming to know more than you do.</p>
+	</section>
+
+	<hr>
+
+	<section class="entry">
+		<h2>Ataraxia</h2>
+		<p class="etymology">Greek: ἀταραξία. Pyrrhonist. Literally: not disturbed.</p>
+		<p>Composure. The calm of not having to defend a claim about how things really are. For the Pyrrhonist it is not chased. It follows epoché, and it arrives once you stop insisting.</p>
+		<p>Ataraxia at pace is what that looks like at work: many things moving, handoffs arriving, and enough composure to act on what appears without needing every estimate to be true. It comes from pacing yourself, not from going faster.</p>
+		<p>It is also relational. Jaco Louw describes a composure reached through another's challenge rather than alone. The calm is not a fortress.</p>
+	</section>
+
+	<hr>
+
 	<p class="closing"><em>This page is updated as the work develops. If a word is here, it has been earned.</em></p>
 </div>
