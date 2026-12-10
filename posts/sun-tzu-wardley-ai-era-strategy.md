@@ -6,7 +6,7 @@ tags: [product-strategy, go-to-market]
 publish_date: 2026-09-04
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Does 2,500-year-old strategy actually apply to an AI-saturated market?" Two overlapping lenses sit above a market map. The first lens is labelled "Wardley: map evolution" over an axis from "Genesis" to "Utility". The second is labelled "Sun Tzu: think about position" over a simple competitor-facing field. Three compact callout boxes read "Capability edges narrow", "Position can outlast a temporary edge", and "Competitor-facing lens". A caveat box reads "Lenses, not validation methods". A closing hand-lettered line at the bottom: "Map where capability sits, then think clearly about position." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7499773906304593920
 cover_image: sun-tzu-wardley-ai-era-strategy.png
 ---
 

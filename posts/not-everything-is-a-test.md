@@ -4,7 +4,7 @@ slug: "not-everything-is-a-test"
 tags: [software-verification, ai-governance]
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper, square format. Title at the top in friendly hand-lettered text: "Not Everything Is A Test". On the left, a panel labelled "A test samples": a large field of dots with only a few circled by a magnifying glass, and a small tag "Says nothing about the rest". On the right, a panel labelled "A checker reads it all": a short chain of linked boxes, each with a tick, and a tag "Complete for the proof, not the world". Below both, a bridge between a block labelled "Maths" and a block labelled "The real world", with the gap under the bridge labelled "The specification: test it here". A closing hand-lettered line at the bottom: "Proof moves the gap to one known place." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark. Keep all text well inside the edges.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7532444217466511360
 publish_date: 2026-12-02
 ---
 

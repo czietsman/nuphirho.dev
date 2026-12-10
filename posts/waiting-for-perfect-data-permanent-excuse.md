@@ -15,7 +15,7 @@ cover_post: |
   Waiting for the data to be perfect is a permanent excuse. Fixing the specific problem once, properly, is the actual work.
 
   New piece on the habit that actually works.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7497197980983209984
 ---
 
 An organisation that waits for its data to be fully correct before adopting AI will never adopt. I do not mean that as a criticism. I mean it as a description of how large-organisation data actually works: data quality is not a precondition you clear once. It is an ongoing condition, ordinary, ever-present, and permanent in exactly the way a fixed launch date is not.

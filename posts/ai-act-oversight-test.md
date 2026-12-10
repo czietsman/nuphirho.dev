@@ -5,7 +5,7 @@ tags: [ai-governance, organisational-design]
 publish_date: 2026-11-18
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "The Oversight Test". A large friendly question card in the centre reads "Can the person who approves this understand it? Can they stop it?" with two bright tick boxes beneath it labelled "Understanding" and "Authority". On the left, a stack of paper forms funnels into a small dark box labelled "Black hole". On the right, a tidy flow of rounded boxes labelled "Pull request", "Gate results", and "Deployment plan" feeds into a smiling board table labelled "Board sees the evidence". A small caveat tag reads "A standard to measure against, not a rule about approvals". A closing hand-lettered line at the bottom: "Keep the purpose. Drop the duplicate step." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7527744818190561280
 ---
 
 Many organisations run on rules they invented, built on their own sense of what control requires. The clearest case I know is an approval chain where the person signing cannot understand what they are signing. I have watched a senior executive approve a ticket with no idea what it was about.

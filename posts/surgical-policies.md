@@ -5,7 +5,7 @@ tags: [ai-governance, organisational-design]
 publish_date: 2026-10-05
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Surgical Policies". A comparison shows a blunt path, "Standard" to "Maximum control" to "Business friction", beside a precise path where "Business purpose", "Actual requirement", and "Material cost" converge through a scalpel-shaped decision point into "Proportionate policy". Three compact callout boxes read "Compliance is a constraint", "Know what the policy protects", and "Imprecision compounds at machine speed". A closing hand-lettered line at the bottom: "Write the narrowest policy that protects what matters." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7512193037083660288
 ---
 
 Your policies are killing your business.
