@@ -6,7 +6,7 @@ tags: [ai-governance, organisational-design, personal-practice]
 publish_date: 2026-08-31
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "The best AI use cases are found, not prescribed". A branching flow begins inside a large boundary labelled "Existing authorised access": "Explore" branches into several small experiment cards, then converges through "Report what helped" into a short list labelled "Useful cases that spread". Alongside it, a rigid checklist labelled "Prescribed too early" ends in question marks. Three compact callout boxes read "Explore inside the boundary", "Let practice reveal value", and "Govern access, not guesses". Add a small source box reading "Parallel: Eric von Hippel, user innovation". A closing hand-lettered line at the bottom: "Create safe room to discover what works." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7499773434487431169
 cover_image: ai-use-cases-found-not-prescribed.jpg
 ---
 

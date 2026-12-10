@@ -6,7 +6,7 @@ series: "The Chief AI Officer's Duties"
 publish_date: 2026-11-02
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "The Job Decides How Much You Build". A hand-drawn bar chart of ten yearly bars along the bottom. Most bars are tall and sunny, one single bar is short and labelled "The year the job did not ask me to build". The last bar is much taller, drawn with a dotted outline and labelled "2026 so far: a different story". A friendly caption box above the chart reads "Counts merged changes, not value". A small second box reads "Team size changes what the count means". A closing hand-lettered line at the bottom: "Delivery, never productivity." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7522675691541180416
 ---
 
 From June to September 2026 I merged about eleven times as many pull requests a month as my own average across 2021 to 2025. The step came in a single month: June.

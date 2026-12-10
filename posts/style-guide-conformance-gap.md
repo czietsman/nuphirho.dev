@@ -6,7 +6,7 @@ tags: [ai-assisted-development, ai-governance]
 publish_date: 2026-09-07
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Your style guide never told anyone how to judge it". A flow begins with a document labelled "Style rules", passes a green check labelled "Technically follows", then encounters a visible gap before "Feels on brand". A rounded bridge labelled "Judging rubric" closes the gap with three stepping stones: "Priority", "Borderline pass", and "Borderline fail". Three compact callout boxes read "Rules are not a rubric", "Tacit judgement stays invisible", and "Write down the judging method". A closing hand-lettered line at the bottom: "Make the hidden standard explicit." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7502369331910049792
 ---
 
 Here is my hypothesis for why AI content can follow the style guide and still feel off. The guide never specified how conformance should be judged, and a seasoned human reviewer filled that gap invisibly for years, and we never had a reason to notice that the gap was there.

@@ -13,7 +13,7 @@ cover_post: |
   I don't have the fix. I have a better account of why the obvious fix won't work.
 
   New piece on why code review depended on something that just quietly disappeared, and why that isn't the same problem as needing a better prompt.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7535245249594712064
 ---
 
 When I wrote a system myself, writing it was where the thinking happened. The edge cases, the choices, the things too obvious to state.

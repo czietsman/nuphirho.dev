@@ -15,7 +15,7 @@ cover_post: |
   Here is what none of the three studies measured: the quality of the instructions and governing documents that direct the AI in the first place.
 
   New piece on the number nobody is tracking.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7497194589079052288
 ---
 
 Ninety-three per cent of enterprise AI budgets go to technology. Seven per cent goes to people (Deloitte, Tech Trends 2026). Ninety-five per cent of organisations report no measurable return from their AI investment (MIT NANDA, The GenAI Divide, July 2025). Those are two separate studies, measuring two separate things, and I am not claiming one caused the other. But put them next to each other and the ratio does most of the arguing by itself.
