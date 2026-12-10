@@ -5,7 +5,7 @@ tags: [ai-adoption]
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper, square format. Title at the top in friendly hand-lettered text: "How Do You Estimate Now?". Across the middle, a row of task cards joined by arrows, each with a tick, labelled "My steps: shorter with AI". Between some of the cards, small hand-off gaps where a card passes to another desk, each marked with a little clock and the label "Handoffs: still waiting". Above the row, a bright flag on a hill labelled "The goal". A closing hand-lettered line at the bottom: "The steps got faster. The handoffs did not." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark. Keep all text well inside the edges.
 publish_date: 2026-11-30
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7532440924463788032
 ---
 
 I have never been good at estimation. Estimating my own work is hard. Estimating someone else's is harder. And it scares me when someone asks me for one, because they never really ask for an estimate. It is always a veiled commitment.

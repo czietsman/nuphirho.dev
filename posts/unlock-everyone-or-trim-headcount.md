@@ -5,7 +5,7 @@ tags: [ai-governance, organisational-design]
 publish_date: 2026-11-25
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Two Ways To Cut Cost". On the left, a rounded box labelled "Trim the headcount" with a small door and a few cartoon notebooks walking out of it, and a faint cloud above it labelled "Never written down". On the right, a rounded box labelled "Unlock everyone" where many small tool icons are being fed by notebooks marked "Skills from every function" into a friendly glowing assistant. Between them a large question card reads "Who wins?" and a small caveat tag reads "A view, not a measured result". A closing hand-lettered line at the bottom: "How much of what you know has never been written down?" Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7529901596625940480
 ---
 
 Cost reduction in an organisation is easily read as headcount reduction. So take two organisations. One unlocks everyone with AI. The other trims its headcount. Which one wins?

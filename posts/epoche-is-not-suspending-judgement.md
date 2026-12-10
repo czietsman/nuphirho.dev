@@ -4,7 +4,7 @@ slug: "epoche-is-not-suspending-judgement"
 tags: [philosophy, software-verification, research-practice]
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper, square format. Title at the top in friendly hand-lettered text: "Epoché Is Not Suspending Judgement". On the left, a small figure-free signpost labelled "Suspending judgement" pointing at a stopped clock, crossed through with a friendly coral line. On the right, a path that keeps moving through three stations: a flask labelled "Science: act on the result", a green tick on a test card labelled "Software: ship on the test", and a speech bubble labelled "Review: act on what it shows". Above each station, a small open hand holding back a card labelled "This is how things really are". A closing hand-lettered line at the bottom: "Act on what appears. Withhold assent from the rest." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark. Keep all text well inside the edges.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/posts/christo-zietsman_epoch%C3%A9-is-usually-translated-as-the-suspension-share-7535258273881513984-tqwP
 publish_date: 2026-12-09
 ---
 

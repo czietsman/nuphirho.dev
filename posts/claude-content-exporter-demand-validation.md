@@ -18,7 +18,7 @@ cover_post: |
   It works by going around limits Claude Projects was never built to expose, which rules out turning it into a product. It does not rule out sharing it.
 
   Should I open source this?
-linkedin_url: https://www.linkedin.com/pulse/i-built-tool-get-my-work-out-claude-projects-should-open-zietsman-ierff
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:ugcPost:7494748650728816640
 ---
 
 When I decided to move my AI research and writing practice from Claude Projects to Claude Code, the first obstacle was straightforward: how do I get the work out?

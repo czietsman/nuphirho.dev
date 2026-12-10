@@ -4,7 +4,7 @@ slug: "everyone-arrives-from-a-fortress"
 tags: [philosophy, research-practice]
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper, square format. Title at the top in friendly hand-lettered text: "Everyone Arrives From A Fortress". On the left, a small castle on a hill labelled "Hold what the evidence has earned", with an open gate labelled "Open to challenge". On the right, a winding path labelled "The movement", carrying a tiny see-through castle in a backpack labelled "The fortress you don't know you have". In the middle, two travellers' paths meeting at a round table labelled "Openness owed by everyone". A closing hand-lettered line at the bottom: "Identity from the movement, not the place." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people's faces, no landmarks, no photographic elements, no logos, and no watermark. Keep all text well inside the edges.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7529900265509097472
 publish_date: 2026-11-23
 ---
 

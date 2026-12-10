@@ -5,7 +5,7 @@ tags: [ai-governance, software-engineering]
 publish_date: 2026-11-16
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Aim It At The Toil". On the left, a friendly robot labelled "AI, default settings" happily speeds up a conveyor of code boxes while a pile labelled "Meetings, waiting, gates" stays exactly the same size. On the right, the same robot wears a small compass and points at that pile, with three tidy labelled streams: "Changes in flight", "Gates and comments", and "Plan, apply, watch, roll back". A small caveat tag reads "One year of survey data and one person's workflow". A closing hand-lettered line at the bottom: "Look at where the time goes. Point the tools there." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7527736567042367488
 ---
 
 DORA's 2024 report found that AI adoption does not, by default, reduce toil. A 25% increase in an individual's AI adoption went with about 2.6% less time spent on work people consider valuable, while time on toilsome work was essentially unaffected. Flow, job satisfaction, and productivity all rose. DORA's own conclusion is that AI has not yet helped people avoid the drudgery of meetings and bureaucracy, and it offers what it calls a vacuum hypothesis for why.

@@ -5,6 +5,7 @@ tags: [ai-assisted-development, personal-practice]
 publish_date: 2026-09-12
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Anthropic Has Let Me Down". A block of ordinary-looking text sits on the left labelled "Looks completely normal", with a magnifying glass revealing tiny hidden marks labelled "Invisible watermark". An arrow leads to a clock labelled "Today: nobody notices", then on to a second panel of the same text under scrutiny labelled "Tomorrow: the tell". A small side callout shows an obviously dated film special effect labelled "We learned to see this too". A closing hand-lettered line at the bottom: "What is imperceptible today becomes obvious tomorrow." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7504430280800354304
 ---
 
 Anthropic has let me down.
