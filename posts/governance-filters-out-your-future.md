@@ -5,7 +5,7 @@ tags: [ai-governance, organisational-design]
 publish_date: 2026-11-09
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Rigour In The Wrong Place Is A Brake". On the left, a wide funnel labelled "Evidence bar at the start" with a few small glowing lightbulbs piling up on a dusty shelf beside it labelled "Shelved, not wrong". On the right, a friendly three-step path of rounded boxes labelled "Ideate", "Corroborate", "Challenge", with the lightbulbs travelling along it. A small speech bubble from the funnel says "Not in the literature: stop", and a second bubble on the path says "Not in the literature: open ground". A closing hand-lettered line at the bottom: "Every rule was locally right." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7524961842851635200
 cover_image: governance-filters-out-your-future.png
 ---
 

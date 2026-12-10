@@ -4,7 +4,7 @@ slug: "ataraxia-at-pace"
 tags: [ai-adoption]
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper, square format. Title at the top in friendly hand-lettered text: "Ataraxia At Pace". Across the middle, a winding path over a chain of rolling hills, each hilltop marked with a small flag labelled "Handoff", and a new hill always peeking up behind the last one. Beside the path, three small parallel tracks labelled "Project A", "Project B", and "Project C", each moving at its own speed, shown by different-length arrows. In one corner, a small notebook labelled "Describe each handoff". In the other, a gauge labelled "Pace" with its needle in the middle. In the far valley, a small calm farm building on a hill, labelled "Ataraxia". A closing hand-lettered line at the bottom: "Calm comes from pacing, not from speed." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark. Keep all text well inside the edges.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7532455442187362304
 publish_date: 2026-12-04
 ---
 

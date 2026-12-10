@@ -6,7 +6,7 @@ series: "AI-assisted acceleration"
 publish_date: 2026-11-27
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "One Person's Acceleration". A simple hand-drawn bar chart across the middle, with low, even bars on the left labelled "2021 to 2025: about 35 a month" and two steps rising on the right, ending in tall bars labelled "June to September 2026: about 370 a month". Beneath it, three small check cards read "Not rollout repeats", "Changes did not shrink", and "92 to 97% merged". A small caveat tag reads "Activity, not value". A closing hand-lettered line at the bottom: "Next: the wider engineering team." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7530143899848306688
 ---
 
 For most of my career I have measured myself against my own past output. Today the comparison is a team of my former selves.

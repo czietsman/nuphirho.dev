@@ -6,7 +6,7 @@ series: "The Chief AI Officer's Duties"
 publish_date: 2026-10-26
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "A Title Is Not A Seat". Two rounded desks side by side. The left desk wears a small name plate reading "Chief Data Officer" with a second, brighter name plate clipped on above it reading "Chief AI Officer", labelled "One seat, two hats". The right desk is empty with a gleaming name plate reading "Chief AI Officer" and a cobweb in the corner, labelled "A title, no work". A friendly arrow between them points at a checklist labelled "The duties" with the caption "Accountability follows the work." A closing hand-lettered line at the bottom: "Ask who does the duties, not who holds the title." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7519751969746493441
 ---
 
 If you are told an organisation has a Chief AI Officer, the title tells you less than you might think. It can be a distinct seat, or a second hat on someone who already has a full job. What tells you more is who is doing the duties.
