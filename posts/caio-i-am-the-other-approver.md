@@ -6,7 +6,7 @@ series: "The Chief AI Officer's Duties"
 publish_date: 2026-10-29
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "One Second Person, Two Jobs". Two lanes side by side. The left lane is labelled "Capability: you cannot hide your own change" and shows a gate with a padlock between a small robot labelled "Author" and a branch labelled "Main". The right lane is labelled "Scepticism: a second mind asks why" and shows a friendly magnifying glass held over a checklist labelled "Intent, tests, review bot, scans". Above both lanes, a small dial runs from "Low risk: gates carry the weight" to "High risk: a person who can say no". A closing hand-lettered line at the bottom: "A rubber stamp looks like a control and is not one." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7519754299472551936
 ---
 
 When an agent writes the code, the risk moves to the approval. A signature on a change nobody understood looks like a control and does not work as one, which makes it worse than no second reviewer at all.

@@ -6,7 +6,7 @@ series: "The Chief AI Officer's Duties"
 publish_date: 2026-10-15
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Low Usage Is Three Different Problems". On the left, a single bar labelled "Low usage" with an arrow splitting it into three smaller rounded boxes: "No access: give them a seat", "Idle seat: have a conversation", and "Seat held by someone who left: take it back". A small calendar icon with a sun on it sits beside the middle box labelled "Check leave first". A closing hand-lettered line at the bottom: "You cannot see who is missing from a list of who showed up." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7515097709582868480
 ---
 
 When I started measuring AI adoption, I wanted to see who used it most, where the median sat, how usage was distributed, whether it was trending, and whether it clustered. The first thing the report showed was simpler: people who could not use AI at all, because nobody had given them access.

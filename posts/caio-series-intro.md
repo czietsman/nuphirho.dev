@@ -6,7 +6,7 @@ series: "The Chief AI Officer's Duties"
 publish_date: 2026-10-08
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "Exploring A New Role, Out Loud". A winding, meandering footpath runs across the poster from a signpost labelled "Chief AI Officer?" past several small stops drawn as rounded boxes: "Two jobs, one title", "Who is missing?", "Who do we reach?", "The platform nobody owns", "A title is not a seat", "Who approves?". Along the path, friendly speech bubbles labelled "Your feedback" nudge the route sideways in a few places, and a few stops have question marks instead of labels. A small dotted detour arrow is labelled "Direction may change". A closing hand-lettered line at the bottom: "A map drawn while walking." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7512193505050386432
 ---
 
 The Chief AI Officer is a new role, and I do not know anyone who can describe it with confidence. I believe I am doing a version of it, so I am going to explore it in public, over a series of posts, and test what I think against what you think. I think the role is still being worked out, and better worked out with other people than announced from one chair.

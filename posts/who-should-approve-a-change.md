@@ -5,7 +5,7 @@ tags: [ai-governance, organisational-design]
 publish_date: 2026-11-20
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper, square format. Title at the top in friendly hand-lettered text: "Who Should Approve A Change?". On the left, a small round table labelled "Change board" with a stack of forms and a tag "Every change, same form". On the right, a pipeline of rounded boxes labelled "Peer review", "Tests", "Rollback", with a tag "Evidence the pipeline already produces". Above both, a signpost labelled "Executives: set the conditions" pointing to three tags: "A clear stance", "Guardrails", "Competent deciders". A closing hand-lettered line at the bottom: "Approve the risky few. Equip everyone else." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark. Keep all text well inside the edges.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7527746006982025216
 ---
 
 Most change approval asks the wrong person, and leans on the wrong safety mechanism. Approval was never what kept systems safe. Fast detection and recovery are.

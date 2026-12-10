@@ -16,7 +16,7 @@ cover_post: |
   Some code is a genuine invariant and never has to change. Some code drifts. Six distinct reasons for the drift, from broken environmental promises to the one person who held it all in their head leaving.
 
   New piece on why code actually rots, and why "it's old" was never a real answer either way.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7535259524497137664
 ---
 
 "This code hasn't changed in twenty years" gets used two opposite ways. Some people mean it as an indictment: the code is old, it must be rewritten. Others mean it as a badge of honour: the code has survived that long, which proves how good it is. The honest answer is neither. It depends.

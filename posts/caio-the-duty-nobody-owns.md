@@ -6,7 +6,7 @@ series: "The Chief AI Officer's Duties"
 publish_date: 2026-10-22
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "The Duty Nobody Named". A tidy checklist of ten rounded tags on the left under the heading "The ten named duties", all marked with ticks. On the right, a hand-drawn workshop bench with gears, pipes, and a small dashboard under the heading "The thing you need to do them". A dotted outline arrow between them reads "Strategy plans for it. No duty owns it." A closing hand-lettered line at the bottom: "Governing needs instruments. Someone has to build them." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7517282272186896384
 ---
 
 Everything in the last few posts needed a piece of engineering that nobody asked me for. It is a daily job that pulls usage, seat, and directory data from several admin systems, joins them by person, and publishes one view with a dated snapshot behind it. It retries when a platform's server fails. It has tests and a place to publish, and it grew a feature at a time as the questions changed.

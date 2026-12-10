@@ -6,7 +6,7 @@ tags: [organisational-design, agentic-development]
 publish_date: 2026-09-02
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper. Title at the top in friendly hand-lettered text: "A handoff isn't finished when you send it". A side-by-side comparison shows "Broadcast" as a single arrow from "Send" into empty space, and "Handoff" as a lively four-step loop labelled "Send", "Acknowledge", "Repeat back", and "Accept". Three compact callout boxes read "Sent is not received", "Record understanding", and "Flag ambiguity before acceptance". A closing hand-lettered line at the bottom: "Done means both sides recorded the transfer." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, rounded boxes, lively arrows, and friendly icons. Happy, welcoming, and energetic; not institutional, clinical, or ominous. No people, no photographic elements, no logos, and no watermark.
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7499773704084799489
 cover_image: handoff-not-finished-until-recorded.jpg
 ---
 
