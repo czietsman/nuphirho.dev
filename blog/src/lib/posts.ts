@@ -2,6 +2,7 @@ import matter from 'gray-matter';
 import { marked, type Token, type Tokens } from 'marked';
 import { markedHighlight } from 'marked-highlight';
 import hljs from 'highlight.js';
+import { parseCoverVideo } from './video.js';
 
 // Plain text is read from the inline tokens rather than stripped out of rendered HTML.
 function inlineText(tokens: Token[]): string {
@@ -52,6 +53,7 @@ export interface PostMeta {
 	series?: string;
 	publishDate: string; // ISO date string
 	coverImage?: string;
+	coverVideo?: string; // YouTube video ID, validated
 	brief?: string;
 	readingTimeMinutes: number;
 	linkedinUrl?: string;
@@ -135,6 +137,7 @@ export function buildMeta(data: Record<string, any>, slug: string, content: stri
 		series: data.series ? String(data.series) : undefined,
 		publishDate: String(data.publish_date),
 		coverImage: resolveCoverImage(data.cover_image),
+		coverVideo: parseCoverVideo(data.cover_video),
 		readingTimeMinutes: readingTimeMinutes(content),
 		linkedinUrl: data.linkedin_url ? String(data.linkedin_url) : undefined,
 	};

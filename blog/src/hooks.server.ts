@@ -7,6 +7,7 @@ const CONTENT_SECURITY_POLICY = [
 	"font-src 'self' https://fonts.gstatic.com",
 	"img-src 'self' data:",
 	"connect-src 'self'",
+	'frame-src https://www.youtube-nocookie.com',
 	"object-src 'none'",
 	"base-uri 'self'",
 	"frame-ancestors 'none'",

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { PageData } from './$types';
 	import { formatDate } from '#lib/format.ts';
+	import CoverVideo from '#lib/CoverVideo.svelte';
 
 	let { data }: { data: PageData } = $props();
 
@@ -38,7 +39,9 @@
 
 <div class="container">
 	<article>
-		{#if data.post.coverImage}
+		{#if data.post.coverVideo}
+			<CoverVideo id={data.post.coverVideo} title={data.post.title} poster={data.post.coverImage} />
+		{:else if data.post.coverImage}
 			<img class="cover-image" src={data.post.coverImage} alt={data.post.title} />
 		{/if}
 		<header class="post-header">
