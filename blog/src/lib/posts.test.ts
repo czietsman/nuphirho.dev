@@ -159,3 +159,20 @@ describe('renderMarkdown', () => {
 		]);
 	});
 });
+
+describe('buildMeta cover_video', () => {
+	const base = { title: 'Title', publish_date: '2026-01-01' };
+
+	it('exposes coverVideo when cover_video is a valid YouTube ID', () => {
+		expect(buildMeta({ ...base, cover_video: 'aaaaaaaaaaa' }, 'slug', 'content').coverVideo).toBe('aaaaaaaaaaa');
+	});
+
+	it('ignores a cover_video that is a full URL', () => {
+		const meta = buildMeta({ ...base, cover_video: 'https://youtu.be/aaaaaaaaaaa' }, 'slug', 'content');
+		expect(meta.coverVideo).toBeUndefined();
+	});
+
+	it('leaves coverVideo undefined when cover_video is absent', () => {
+		expect(buildMeta(base, 'slug', 'content').coverVideo).toBeUndefined();
+	});
+});

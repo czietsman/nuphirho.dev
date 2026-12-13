@@ -61,3 +61,37 @@ describe('post page social image meta', () => {
 		expect(document.head.querySelector('meta[property="og:image"]')).toBeNull();
 	});
 });
+
+describe('post page cover video', () => {
+	const withVideo = { ...basePost, coverImage: 'https://blog.nuphirho.dev/hero.png', coverVideo: 'aaaaaaaaaaa' };
+
+	it('shows the local cover as a play button and no iframe on page view', async () => {
+		const { container } = render(Page, { data: { post: withVideo } });
+
+		expect(await screen.findByRole('button', { name: 'Play the video' })).toBeInTheDocument();
+		expect(container.querySelector('iframe')).toBeNull();
+		expect(container.querySelector('img.cover-image')).toBeNull();
+		expect(container.querySelector('img')).toHaveAttribute('src', 'https://blog.nuphirho.dev/hero.png');
+	});
+
+	it('keeps og:image as the local still and adds no og:video', () => {
+		render(Page, { data: { post: withVideo } });
+
+		expect(document.head.querySelector('meta[property="og:image"]')).toHaveAttribute(
+			'content',
+			'https://blog.nuphirho.dev/hero.png'
+		);
+		expect(document.head.querySelector('meta[property="og:video"]')).toBeNull();
+	});
+
+	it('shows a titled video link and no player when there is no cover image', () => {
+		const { container } = render(Page, { data: { post: { ...basePost, coverVideo: 'aaaaaaaaaaa' } } });
+
+		expect(screen.getByRole('link', { name: /A post with a hero/ })).toHaveAttribute(
+			'href',
+			'https://www.youtube.com/watch?v=aaaaaaaaaaa'
+		);
+		expect(container.querySelector('iframe')).toBeNull();
+		expect(screen.queryByRole('img')).toBeNull();
+	});
+});
