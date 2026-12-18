@@ -12,6 +12,7 @@ const ROUTES = [
 	'/papers',
 	'/privacy',
 	'/roadmap',
+	'/terms',
 	'/words-of-meaning'
 ];
 

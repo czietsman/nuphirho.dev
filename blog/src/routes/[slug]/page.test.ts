@@ -84,13 +84,10 @@ describe('post page cover video', () => {
 		expect(document.head.querySelector('meta[property="og:video"]')).toBeNull();
 	});
 
-	it('shows a titled video link and no player when there is no cover image', () => {
+	it('shows a titled play panel and no player when there is no cover image', async () => {
 		const { container } = render(Page, { data: { post: { ...basePost, coverVideo: 'aaaaaaaaaaa' } } });
 
-		expect(screen.getByRole('link', { name: /A post with a hero/ })).toHaveAttribute(
-			'href',
-			'https://www.youtube.com/watch?v=aaaaaaaaaaa'
-		);
+		expect(await screen.findByRole('button', { name: 'Play the video' })).toHaveTextContent('A post with a hero');
 		expect(container.querySelector('iframe')).toBeNull();
 		expect(screen.queryByRole('img')).toBeNull();
 	});

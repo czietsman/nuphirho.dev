@@ -101,6 +101,7 @@
 			<a href="https://www.linkedin.com/in/christo-zietsman/">LinkedIn</a>
 			<a href="/privacy">Privacy</a>
 			<a href="/cookies">Cookies</a>
+			<a href="/terms">Terms</a>
 		</span>
 	</div>
 </footer>

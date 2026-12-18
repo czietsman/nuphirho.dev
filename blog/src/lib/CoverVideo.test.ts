@@ -49,14 +49,24 @@ describe('CoverVideo on play', () => {
 });
 
 describe('CoverVideo without a poster', () => {
-	it('shows only a titled link to the video, with no iframe or button', async () => {
-		const { container } = render(CoverVideo, { id: 'aaaaaaaaaaa', title: 'A post' });
-		const link = screen.getByRole('link', { name: /A post/ });
+	const bare = { id: 'aaaaaaaaaaa', title: 'A post' };
 
-		expect(link).toHaveAttribute('href', 'https://www.youtube.com/watch?v=aaaaaaaaaaa');
-		expect(link).toHaveAttribute('rel', 'noopener noreferrer');
-		expect(container.querySelector('iframe')).toBeNull();
-		expect(container.querySelector('button')).toBeNull();
+	it('shows a titled play panel with no image and nothing from YouTube', async () => {
+		const { container } = render(CoverVideo, bare);
+		const button = await screen.findByRole('button', { name: 'Play the video' });
+
+		expect(button.getAttribute('type')).toBe('button');
+		expect(button).toHaveTextContent('A post');
 		expect(container.querySelector('img')).toBeNull();
+		expect(container.querySelector('iframe')).toBeNull();
+		expect(container.innerHTML).not.toContain('ytimg');
+	});
+
+	it('swaps the panel for the privacy-enhanced player on play', async () => {
+		const { container } = render(CoverVideo, bare);
+		await fireEvent.click(await screen.findByRole('button', { name: 'Play the video' }));
+
+		expect(container.querySelector('iframe')).toHaveAttribute('src', 'https://www.youtube-nocookie.com/embed/aaaaaaaaaaa?autoplay=1&rel=0');
+		expect(container.querySelector('button')).toBeNull();
 	});
 });
