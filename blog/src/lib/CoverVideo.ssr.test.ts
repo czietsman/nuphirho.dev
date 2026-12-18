@@ -23,3 +23,17 @@ describe('CoverVideo prerendered HTML (what a browser without JavaScript sees)',
 		expect(body).toContain('src="https://blog.nuphirho.dev/hero.png"');
 	});
 });
+
+describe('CoverVideo prerendered HTML without a poster', () => {
+	const { body } = render(CoverVideo, { props: { id: 'aaaaaaaaaaa', title: 'A post' } });
+
+	it('is a titled new-tab link to YouTube, with no button, image or iframe', () => {
+		expect(body).toContain('href="https://www.youtube.com/watch?v=aaaaaaaaaaa"');
+		expect(body).toContain('target="_blank"');
+		expect(body).toContain('aria-label="Play the video"');
+		expect(body).toContain('A post');
+		expect(body).not.toContain('<button');
+		expect(body).not.toContain('<img');
+		expect(body).not.toContain('<iframe');
+	});
+});

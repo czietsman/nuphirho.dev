@@ -6,7 +6,7 @@ describe('sitemap', () => {
 		const response = GET({} as Parameters<typeof GET>[0]);
 		const body = await response.text();
 
-		for (const route of ['/business-card', '/papers', '/privacy', '/cookies']) {
+		for (const route of ['/business-card', '/papers', '/privacy', '/cookies', '/terms']) {
 			expect(body).toContain(`<loc>https://nuphirho.dev${route}</loc>`);
 		}
 	});

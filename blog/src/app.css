@@ -576,6 +576,26 @@ a:hover, a:focus {
   border-radius: 8px;
 }
 
-.video-link {
-  margin-block-end: 2.5rem;
+/* No cover image: a plain 16:9 panel with the title and the play button. */
+.video-panel {
+  aspect-ratio: 16 / 9;
+  background: var(--colour-code-block-bg);
+}
+
+.video-panel .video-play {
+  background: var(--colour-accent);
+}
+
+.video-panel:hover .video-play,
+.video-panel:focus-visible .video-play {
+  background: var(--colour-accent-muted);
+}
+
+.video-panel-title {
+  position: absolute;
+  inset-inline: 1.5rem;
+  inset-block-end: 1.25rem;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: start;
 }

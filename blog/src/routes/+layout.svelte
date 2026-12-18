@@ -97,6 +97,7 @@
 			<a href="https://www.linkedin.com/in/christo-zietsman/">LinkedIn</a>
 			<a href="https://nuphirho.dev/privacy">Privacy</a>
 			<a href="https://nuphirho.dev/cookies">Cookies</a>
+			<a href="https://nuphirho.dev/terms">Terms</a>
 		</span>
 	</div>
 </footer>

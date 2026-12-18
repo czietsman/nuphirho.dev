@@ -6,6 +6,7 @@
 	// The prerendered page, and any browser without JavaScript, gets a plain
 	// link to YouTube. Once the page is interactive the link becomes a button
 	// that swaps in the player. Nothing from YouTube loads before the click.
+	// Without a cover image the poster is a plain panel showing the title.
 	let interactive = $state(false);
 	let playing = $state(false);
 	let frame = $state<HTMLIFrameElement>();
@@ -32,22 +33,39 @@
 			allowfullscreen
 		></iframe>
 	</div>
-{:else if poster}
+{:else}
 	<div class="video-cover">
 		{#if interactive}
-			<button type="button" class="video-poster" aria-label="Play the video" onclick={() => (playing = true)}>
-				<img src={poster} alt="" />
+			<button
+				type="button"
+				class="video-poster"
+				class:video-panel={!poster}
+				aria-label="Play the video"
+				onclick={() => (playing = true)}
+			>
+				{#if poster}
+					<img src={poster} alt="" />
+				{:else}
+					<span class="video-panel-title">{title}</span>
+				{/if}
 				<span class="video-play" aria-hidden="true"></span>
 			</button>
 		{:else}
-			<a class="video-poster" href={youtubeWatchUrl(id)} target="_blank" rel="noopener noreferrer" aria-label="Play the video">
-				<img src={poster} alt="" />
+			<a
+				class="video-poster"
+				class:video-panel={!poster}
+				href={youtubeWatchUrl(id)}
+				target="_blank"
+				rel="noopener noreferrer"
+				aria-label="Play the video"
+			>
+				{#if poster}
+					<img src={poster} alt="" />
+				{:else}
+					<span class="video-panel-title">{title}</span>
+				{/if}
 				<span class="video-play" aria-hidden="true"></span>
 			</a>
 		{/if}
 	</div>
-{:else}
-	<p class="video-link">
-		<a href={youtubeWatchUrl(id)} target="_blank" rel="noopener noreferrer">Watch the video: {title}</a>
-	</p>
 {/if}
