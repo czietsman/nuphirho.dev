@@ -13,17 +13,17 @@
     "test": "svelte-kit sync && vitest run"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261125.1",
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@sveltejs/adapter-cloudflare": "8.0.2",
-    "@sveltejs/kit": "^3.5.0",
+    "@sveltejs/kit": "^3.5.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/svelte": "^5.4.2",
-    "jsdom": "^31.0.1",
-    "svelte": "^5.60.2",
-    "vite": "^8.4.1",
+    "jsdom": "^31.3.0",
+    "svelte": "^5.61.1",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.176.0"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
