@@ -5,7 +5,7 @@ tags: [ai-adoption]
 cover_image_prompt: |
   A full explainer infographic in the style of a colourful, cheerful, hand-drawn line-art poster on light cream paper, square format. Title at the top in friendly hand-lettered text: "Start With The Easiest Problem". On the left, a very tall mountain labelled "Highest return" with padlocked gates on the path, tagged "Financial data", "Customer data" and "Credentials". On the right, a small friendly hill labelled "Easiest problem people care about" with one open gate and a little group climbing it. From the top of the small hill, stepping stones lead on towards the mountain, labelled "Add a source", "Add a use case", "Repeat". Below, a small rewind arrow over a stack of old records labelled "Back test on the past", with one sealed box labelled "Held back". A closing hand-lettered line at the bottom: "Build the capability, not the single win." Bright coral, turquoise, sunny yellow, leaf green, sky blue, and warm orange accents, with dark legible lettering, friendly and energetic; not institutional, clinical, or ominous.
 publish_date: 2026-12-21
-linkedin_url:
+linkedin_url: https://www.linkedin.com/posts/christo-zietsman_the-obvious-way-to-choose-a-first-ai-use-share-7540501614361628673-x83N/
 ---
 
 The obvious way to choose a first AI use case is to take the one with the highest return. I'd choose differently.
