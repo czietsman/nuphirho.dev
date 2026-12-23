@@ -33,3 +33,9 @@ variable "email_routing_youtube_destination" {
   type        = string
   sensitive   = true
 }
+
+variable "email_routing_github_destination" {
+  description = "Destination address for the github@nuphirho.dev email routing rule"
+  type        = string
+  sensitive   = true
+}

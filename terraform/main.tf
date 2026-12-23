@@ -203,6 +203,7 @@ locals {
     "contact"  = var.email_routing_contact_destination
     "security" = var.email_routing_security_destination
     "youtube"  = var.email_routing_youtube_destination
+    "github"   = var.email_routing_github_destination
   }
 }
 
