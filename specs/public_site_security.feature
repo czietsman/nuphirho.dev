@@ -16,3 +16,12 @@ Feature: Public site security baseline
   Scenario: A crawler requests the main sitemap
     When the sitemap is generated
     Then it includes the papers, privacy, and cookie pages
+
+  Scenario: A visitor opens a blog address that does not exist
+    When the blog answers
+    Then the visitor sees a not-found page that leads back to the posts
+    And no Worker runs
+
+  Scenario: A script sends the visit counter an invented address
+    When the address is not a published page
+    Then the counter refuses it and writes nothing
