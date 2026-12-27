@@ -10,7 +10,7 @@ cover_image_prompt: |
 linkedin_url:
 ---
 
-I saw my wife in Power Automate, directed by ChatGPT, building a scheduler app. She has never done anything like that before.
+I saw my wife in Power Automate, directed by Microsoft Copilot, building a scheduler app. She has never done anything like that before.
 
 She had been asking for it for years. It never got attention, so she is doing it herself.
 
